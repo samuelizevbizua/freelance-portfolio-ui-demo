@@ -40,7 +40,7 @@ export const CTA1 = () => {
         <div className="absolute top-0 right-[-18px] ">
           <img
             className="transform z-0 lg:scale-90 scale-50"
-            src="/assets/thunder_white.png"
+            src="./assets/thunder_white.png"
             alt=""
           />
         </div>
@@ -57,7 +57,7 @@ export const CTA1 = () => {
           <button className="btn">Get started - It's free</button>
           <div className="grid grid-cols-2 items-center place-items-center justify-items-center md:gap-4">
             <img
-              src="/assets/generalists.png"
+              src="./assets/generalists.png"
               alt=""
               className="lg:scale-100 scale-75"
             />
@@ -92,7 +92,7 @@ export const CTA2 = () => {
       <div className="overflow-hidden flex lg:flex-row flex-col items-center justify-between relative bg-gradient-to-r from-secondary-100 to-secondary-lightPink rounded-3xl">
         {currWidth > 1024 && (
           <div className="flex-1 transform translate-y-[15%]">
-            <img src="/assets/cta_right.png" alt="" />
+            <img src="./assets/cta_right.png" alt="" />
           </div>
         )}
 

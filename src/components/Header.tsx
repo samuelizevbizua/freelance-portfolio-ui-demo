@@ -43,8 +43,8 @@ const Header = () => {
       className="pt-3 pb-5 font-semibold text-gray-700 relative"
     >
       <div className="nav-container flex justify-between items-center">
-        <a href="/">
-          <img className="logo" src="/assets/fueler_logo.svg" alt="fueler" />
+        <a href="./">
+          <img className="logo" src="./assets/fueler_logo.svg" alt="fueler" />
         </a>
 
         <div
@@ -53,22 +53,22 @@ const Header = () => {
         >
           <ul className="nav-list md:flex gap-10 ml-7">
             <li>
-              <a href="/#">Blog</a>
+              <a href="./#">Blog</a>
             </li>
             <li>
-              <a href="/#">Project Ideas</a>
+              <a href="./#">Project Ideas</a>
             </li>
             <li>
-              <a href="/#">Discover</a>
+              <a href="./#">Discover</a>
             </li>
             <li>
               <div>
-                <a href="/#">Resources</a>
+                <a href="./#">Resources</a>
                 <i className="fa-solid fa-caret-down ml-2"></i>
               </div>
             </li>
             <li>
-              <a href="/#">Premium</a>
+              <a href="./#">Premium</a>
             </li>
           </ul>
 

@@ -78,13 +78,13 @@ const WorkProof = () => {
             >
               <img
                 className="absolute top-2 left-2 w-[43px]"
-                src="/assets/thunder_blue.png"
+                src="./assets/thunder_blue.png"
                 alt=""
               />
               <img
                 className="rounded-full"
                 width={138}
-                src={`/assets/repository/profiles/avatar-${proof.profile}.png`}
+                src={`./assets/repository/profiles/avatar-${proof.profile}.png`}
                 alt=""
               />
               <div className="flex flex-col md:items-start items-center">
@@ -111,7 +111,7 @@ const WorkProof = () => {
             {cards.map((card) => (
               <img
                 key={card}
-                src={`/assets/repository/proofs/card-${card}.png`}
+                src={`./assets/repository/proofs/card-${card}.png`}
                 alt=""
               />
             ))}
@@ -123,7 +123,7 @@ const WorkProof = () => {
             {cards.map((card) => (
               <img
                 key={card}
-                src={`/assets/repository/proofs/card-${card}.png`}
+                src={`./assets/repository/proofs/card-${card}.png`}
                 alt=""
               />
             ))}

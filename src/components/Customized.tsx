@@ -149,7 +149,7 @@ const Customized = () => {
             <button className="btn">Create my profile</button>
           </div>
           <div className="flex-1">
-            <img src={`/assets/repository/customP/${imgSrc}.png`} alt="" />
+            <img src={`./assets/repository/customP/${imgSrc}.png`} alt="" />
           </div>
         </div>
       </div>

@@ -73,7 +73,7 @@ const Workers = () => {
               <img
                 key={ind}
                 width={180}
-                src={`/assets/workers/${img.srcExt}.png`}
+                src={`./assets/workers/${img.srcExt}.png`}
                 alt=""
               />
             ))}
@@ -88,7 +88,7 @@ const Workers = () => {
                   className="mx-auto my-0"
                   width="90%"
                   key={ind}
-                  src={`/assets/workers/${wrk.srcExt}.png`}
+                  src={`./assets/workers/${wrk.srcExt}.png`}
                   alt=""
                 />
               ))}
@@ -104,7 +104,7 @@ const Workers = () => {
                   className="mx-auto my-0"
                   width="90%"
                   key={ind}
-                  src={`/assets/workers/${wrk.srcExt}.png`}
+                  src={`./assets/workers/${wrk.srcExt}.png`}
                   alt=""
                 />
               ))}

@@ -28,7 +28,7 @@ const PortfolioTool = () => {
       <div className="container">
         <img
           className="my-0 mx-auto rounded-[21px]"
-          src={`/assets/${
+          src={`./assets/${
             currWidth <= 992 ? "portfolio-tool_sec-mbl" : "portfolio-tool_pri"
           }.webp`}
           alt=""

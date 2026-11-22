@@ -27,7 +27,7 @@ const Trending = () => {
           {count.map((count) => (
             <div className="shadow-xl" key={count}>
               <img
-                src={`/assets/repository/trending/card-${count}.png`}
+                src={`./assets/repository/trending/card-${count}.png`}
                 alt=""
               />
             </div>
@@ -40,7 +40,7 @@ const Trending = () => {
           {count.map((count) => (
             <div className="shadow-xl" key={count}>
               <img
-                src={`/assets/repository/trending/card-${count}.png`}
+                src={`./assets/repository/trending/card-${count}.png`}
                 alt=""
               />
             </div>

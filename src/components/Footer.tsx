@@ -7,7 +7,7 @@ const Footer = () => {
         <div className=" col-span-1">
           <img
             className="mb-[16px] md:w-[160px] w-[200px]"
-            src="/assets/logo_registered.svg"
+            src="./assets/logo_registered.svg"
             alt="fueler logo"
           />
           <p className="text-[#2c2c2c] md:text-base text-md">

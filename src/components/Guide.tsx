@@ -35,7 +35,7 @@ const Guide = () => {
 
       <img
         onClick={() => setIsOpen(true)}
-        src="/assets/video_device.png"
+        src="./assets/video_device.png"
         className="mx-auto my-0 cursor-pointer"
         width={551}
         alt=""

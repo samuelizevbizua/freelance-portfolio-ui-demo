@@ -161,7 +161,7 @@ const RepositoryOfWork = () => {
             >
               <img
                 className="rounded-[14px] md:h-[129px]"
-                src={`/assets/repository/thumbnails/${item.thumbnail}`}
+                src={`./assets/repository/thumbnails/${item.thumbnail}`}
                 alt=""
               />
               <p className="font-semibold text-primary">
@@ -173,13 +173,13 @@ const RepositoryOfWork = () => {
                 <span className="flex gap-2 items-center font-semibold">
                   <img
                     className="w-[40px]"
-                    src={`/assets/repository/profiles/${item.profile}.png`}
+                    src={`./assets/repository/profiles/${item.profile}.png`}
                     alt=""
                   />
                   <span className="text-sm font-lighter">{item.name}</span>
                 </span>
                 <span className="inline-flex gap-3 items-center text-sm font-semibold">
-                  <img className="w-[25px]" src="/assets/fire.png" alt="fire" />{" "}
+                  <img className="w-[25px]" src="./assets/fire.png" alt="fire" />{" "}
                   0s
                 </span>
               </div>
@@ -202,7 +202,7 @@ const RepositoryOfWork = () => {
           >
             <img
               className="rounded-[14px] md:h-[129px]"
-              src={`/assets/repository/thumbnails/${item.thumbnail}`}
+              src={`./assets/repository/thumbnails/${item.thumbnail}`}
               alt=""
             />
             <p className="font-semibold text-primary">
@@ -214,13 +214,13 @@ const RepositoryOfWork = () => {
               <span className="flex gap-2 items-center font-semibold">
                 <img
                   className="w-[40px]"
-                  src={`/assets/repository/profiles/${item.profile}.png`}
+                  src={`./assets/repository/profiles/${item.profile}.png`}
                   alt=""
                 />
                 <span className="text-sm font-lighter">{item.name}</span>
               </span>
               <span className="inline-flex gap-3 items-center text-sm font-semibold">
-                <img className="w-[25px]" src="/assets/fire.png" alt="fire" />{" "}
+                <img className="w-[25px]" src="./assets/fire.png" alt="fire" />{" "}
                 0s
               </span>
             </div>

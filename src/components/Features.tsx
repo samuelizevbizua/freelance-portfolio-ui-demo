@@ -69,7 +69,7 @@ const Features = () => {
                 className={`absolute top-5 left-[-28px] bg-white transform rotate-[-20deg] max-w-max p-[10px] rounded-xl shadow-lg ${
                   active === index ? "block" : "hidden"
                 }`}
-                src={`/assets/accordion/icon-${index + 1}.png`}
+                src={`./assets/accordion/icon-${index + 1}.png`}
                 width={49}
                 alt=""
               />
@@ -98,7 +98,7 @@ const Features = () => {
         </div>
 
         <div className="flex-1 hidden lg:block">
-          <img src={`/assets/accordion/${img}.webp`} alt="" />
+          <img src={`./assets/accordion/${img}.webp`} alt="" />
         </div>
       </div>
     </div>

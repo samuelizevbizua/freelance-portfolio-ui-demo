@@ -4,8 +4,8 @@ const WhyFeuler = () => {
   return (
     <div className="container pt-[103px] grid lg:grid-cols-2">
       <div className="relative">
-        <img className="absolute top-[59px] left-[20px] w-[87px]" src="/assets/thunder_blue.png" alt="" />
-        <img src="/assets/why_fueler-img.jpg" alt="" />
+        <img className="absolute top-[59px] left-[20px] w-[87px]" src="./assets/thunder_blue.png" alt="" />
+        <img src="./assets/why_fueler-img.jpg" alt="" />
       </div>
 
       <div className="md:pl-24">
@@ -20,7 +20,7 @@ const WhyFeuler = () => {
         <ul className="flex flex-col gap-4">
           <li className="flex justify-center gap-[35px]">
             <div className="w-[148px]">
-              <img src="/assets/bulb.png" alt="bulb" />
+              <img src="./assets/bulb.png" alt="bulb" />
             </div>
             <div>
               <p className="text-lg font-semibold mb-2">
@@ -35,7 +35,7 @@ const WhyFeuler = () => {
 
           <li className="flex justify-center gap-[35px]">
             <div className="w-[148px]">
-              <img src="/assets/folder.png" alt="folder" />
+              <img src="./assets/folder.png" alt="folder" />
             </div>
             <div>
               <p className="text-lg font-semibold mb-2">
@@ -50,7 +50,7 @@ const WhyFeuler = () => {
 
           <li className="flex justify-center gap-[35px]">
             <div className="w-[148px]">
-              <img src="/assets/clock.png" alt="clock" />
+              <img src="./assets/clock.png" alt="clock" />
             </div>
             <div>
               <p className="text-lg font-semibold mb-2">

@@ -37,7 +37,7 @@ const Trust = () => {
               key={ind}
               width={85}
               className="rounded-full"
-              src={`/assets/repository/communities/${pic}.png`}
+              src={`./assets/repository/communities/${pic}.png`}
               alt=""
             />
           ))}
@@ -56,7 +56,7 @@ const Trust = () => {
           {tweets.map((item) => (
             <img
               key={item}
-              src={`/assets/repository/tweets/advice_${item}.png`}
+              src={`./assets/repository/tweets/advice_${item}.png`}
               alt=""
             />
           ))}
