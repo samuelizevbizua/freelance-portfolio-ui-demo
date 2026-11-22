@@ -10,7 +10,7 @@ interface Accordions {
 const Features = () => {
   const [active, setActive] = useState(null);
   const [img, setImg] = useState("img-1");
-  const [points, setPoints] = useState<Accordions[]>([
+  const [points] = useState<Accordions[]>([
     {
       topic: "Specially Built for Generalists",
       desc: "Your proof of work is the the best way to show your multi-skilled individuality to the world",

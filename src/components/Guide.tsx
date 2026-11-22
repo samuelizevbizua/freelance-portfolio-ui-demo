@@ -1,13 +1,11 @@
 // @ts-nocheck
-import React, { useState } from "react";
+import { useState } from "react";
 import {
   DialogActions,
-  Slide,
   Dialog,
   useMediaQuery,
   useTheme,
 } from "@mui/material";
-import { TransitionProps } from "@mui/material/transitions";
 
 const Guide = () => {
   const [isOpen, setIsOpen] = useState(false);
@@ -15,15 +13,6 @@ const Guide = () => {
   const theme = useTheme();
 
   const fullScreen = useMediaQuery(theme.breakpoints.down("md"));
-
-  const Transition = React.forwardRef(function Transition(
-    props: TransitionProps & {
-      children: React.ReactElement<any, any>;
-    },
-    ref: React.Ref<unknown>
-  ) {
-    return <Slide direction="down" ref={ref} {...props} />;
-  });
 
   return (
     <div className="container">
