@@ -73,10 +73,7 @@ const Header = () => {
           </ul>
 
           <div className="ml-7 md:flex grid md:gap-5 justify-items-start">
-            <button className="hover:text-secondary-pink transition ease-in-out duration-200 md:p-0 pb-2">
-              Login
-            </button>
-            <button className="btn mt-2">Register</button>
+            <span aria-label="Demo interface" className="mt-2 rounded-full border border-gray-300 px-4 py-2 text-sm font-semibold">UI Demo</span>
           </div>
         </div>
 

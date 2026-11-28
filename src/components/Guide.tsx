@@ -56,15 +56,10 @@ const Guide = () => {
               />
             </svg>
           </DialogActions>
-          <iframe
-            width="100%"
-            height={432}
-            src="https://www.youtube.com/embed/fu3VNaZU12I"
-            title="The Ultimate Guide to Use Fueler | Fueler"
-            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-            allowFullScreen
-          ></iframe>
-        </div>
+          <div style={{ minHeight: 320, display: "grid", placeItems: "center", padding: 32, background: "#f4f6fa", color: "#333", textAlign: "center" }}>
+            <p>This portfolio UI demo showcases example workflows for organizing and presenting work.</p>
+          </div>
+</div>
       </Dialog>
     </div>
   );

@@ -1,4 +1,5 @@
 import React from "react";
+import DemoBanner from "./components/DemoBanner";
 import Header from "./components/Header";
 import { CTA1, CTA2 } from "./components/CTA";
 import Workers from "./components/Workers";
@@ -16,6 +17,7 @@ import Customized from "./components/Customized";
 function App() {
   return (
     <div>
+      <DemoBanner />
       <Header />
       <CTA1 />
       <div className="my-[99px] mx-auto grid place-items-center gap-[56px]">
